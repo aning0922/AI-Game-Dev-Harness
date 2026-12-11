@@ -2,7 +2,7 @@
 
 **主线只需要一个本地 PDF。** 四页依次讲 D8 保存失败、双工作树分工、D9 按键结果和跨提交拒绝。第 3 页是按实际输入记录重绘的状态表，现场展示的是历史实测摘录。[打开投屏文件](ai-friday.pdf) · [下载 PDF](ai-friday.pdf?raw=true) · [口播稿](talk-3min.md)
 
-如需展示后续可玩成果，可在问答时播放 [CH-03 的 35 秒 Mac 实机录像](../media/ch03-mac-gameplay.mp4)。双 Agent 案例使用的 D9 原型画面见[电池案例](../docs/case-study.md)。
+如需展示后续可玩成果，可提前[下载 CH-03 的 35 秒 Mac 实机录像](../media/ch03-mac-gameplay.mp4?raw=true)，问答时在本机播放。双 Agent 案例使用的 D9 原型画面见[电池案例](../docs/case-study.md)。
 
 ## 上台前
 

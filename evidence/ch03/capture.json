@@ -63,5 +63,15 @@
     "duration_seconds": 35.230667,
     "segment_2_starts_at_seconds": 19.093333,
     "max_frame_timestamp_delta_seconds": 1e-06
+  },
+  "readme_preview": {
+    "file": "ch03-ride-preview.gif",
+    "sha256": "1ec186c1bfa9042c6b47f43ca35025a7218cbabf486a78b3c969823ce3ccf740",
+    "source": "ch03-mac-gameplay.mp4",
+    "start_seconds": 25.75,
+    "duration_seconds": 8.0,
+    "frames": 50,
+    "width": 512,
+    "height": 320
   }
 }

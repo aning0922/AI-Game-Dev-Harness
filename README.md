@@ -4,9 +4,16 @@
 
 ## 最新可玩画面
 
+![CH-03 Mac 独立包实录节选，配送员带餐上车、骑行并停车下车](media/ch03-ride-preview.gif)
+
+**CH-03 配送员与电动车联合表现。** 上方 8 秒节选来自 Mac 独立试玩包的窗口实录。完整视频分为两段。前 19 秒在维修点取电池、装车并骑行，随后切到已有携餐存档，上车骑行、停车下车后，餐包重新出现在配送员手中。[下载 35 秒完整实录（MP4，6.4 MiB）](media/ch03-mac-gameplay.mp4?raw=true) · [双手持物近景](media/ch03-carrying.png)
+
+<details>
+<summary>查看原始骑行截图（Unity Game View，1920 × 1080）</summary>
+
 ![CH-03 运行中的游戏画面，配送员从维修点骑车驶入街道，HUD 显示电池已安装、电机已开启。](media/ch03-riding.png)
 
-**CH-03 配送员与电动车联合表现。** 上图是 Unity Game View 的原始截图。视频来自同一候选的 Mac 独立试玩包。前 19 秒在维修点取电池、装车并骑行，随后切到已有携餐存档，上车骑行、停车下车后，餐包重新出现在配送员手中。[35 秒实机录像](media/ch03-mac-gameplay.mp4) · [下载 MP4](media/ch03-mac-gameplay.mp4?raw=true) · [双手持物近景](media/ch03-carrying.png)
+</details>
 
 ## 真实案例与核心数据
 

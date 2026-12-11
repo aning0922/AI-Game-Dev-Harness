@@ -1,0 +1,95 @@
+{
+  "game_validation": {
+    "candidate": "A",
+    "run": "run-A",
+    "status": "PASS",
+    "profile": "integration",
+    "reason": "all_required_checks_passed",
+    "checks": [
+      {
+        "name": "scope",
+        "status": "PASS"
+      },
+      {
+        "name": "assets",
+        "status": "PASS",
+        "guid_count": 113
+      },
+      {
+        "name": "edit",
+        "status": "PASS",
+        "unity_exit": 0,
+        "wrapper_exit": 0
+      },
+      {
+        "name": "play",
+        "status": "PASS",
+        "unity_exit": 0,
+        "wrapper_exit": 0
+      }
+    ]
+  },
+  "test_run_xml_attributes": {
+    "edit": {
+      "result": "Passed",
+      "total": "23",
+      "passed": "23",
+      "failed": "0",
+      "skipped": "0",
+      "inconclusive": "0"
+    },
+    "play": {
+      "result": "Passed",
+      "total": "5",
+      "passed": "5",
+      "failed": "0",
+      "skipped": "0",
+      "inconclusive": "0"
+    }
+  },
+  "harness_regression_stdout_tail": [
+    "Ran 86 tests in 32.691s",
+    "",
+    "OK"
+  ],
+  "game_gate": {
+    "task": "QA-909",
+    "eligible": true,
+    "reason": null,
+    "candidate": "A",
+    "base": "D9-base",
+    "run": "run-A"
+  },
+  "old_receipt_for_delivery": {
+    "task": "QA-909",
+    "eligible": false,
+    "reason": "candidate_ref_changed",
+    "candidate": "B",
+    "base": "D9-base",
+    "run": "run-A"
+  },
+  "new_delivery_validation": {
+    "candidate": "B",
+    "run": "run-B",
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "python",
+        "status": "PASS",
+        "exit": 0
+      },
+      {
+        "name": "edit",
+        "status": "PASS",
+        "unity_exit": 0,
+        "wrapper_exit": 0
+      },
+      {
+        "name": "play",
+        "status": "PASS",
+        "unity_exit": 0,
+        "wrapper_exit": 0
+      }
+    ]
+  }
+}

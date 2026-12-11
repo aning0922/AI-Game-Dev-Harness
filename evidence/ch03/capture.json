@@ -1,0 +1,67 @@
+{
+  "version": "CH-03",
+  "mac_build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0
+  },
+  "test_run_xml_attributes": {
+    "edit": {
+      "result": "Passed",
+      "total": "122",
+      "passed": "122",
+      "failed": "0",
+      "skipped": "0",
+      "inconclusive": "0"
+    },
+    "play": {
+      "result": "Passed",
+      "total": "10",
+      "passed": "10",
+      "failed": "0",
+      "skipped": "0",
+      "inconclusive": "0"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "ch03-riding.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6eaaf17ba63f8e817cefa06f5f349f2296e346c09b97121c912e3bcfe4adccbe",
+      "capture": "Unity Game View"
+    },
+    {
+      "file": "ch03-carrying.png",
+      "width": 1000,
+      "height": 800,
+      "sha256": "8dadc39d5f847aa42904c169b44f5a68c70c5d851692e76b278c1e85362d2d78",
+      "capture": "Unity runtime review camera"
+    }
+  ],
+  "standalone_recordings": [
+    {
+      "source": "joint-play",
+      "source_sha256": "b9399218591dd742b6ec855c9d63b4027ddeb1a8023288110db79be3b329187c",
+      "duration_seconds": 19.093333,
+      "frames": 560
+    },
+    {
+      "source": "old-meal",
+      "source_sha256": "5c89af82870eef847c72c8ab5e2b23d9116f71cdf0aea8ee5954e73ec86876ad",
+      "duration_seconds": 16.136667,
+      "frames": 473
+    }
+  ],
+  "published_video": {
+    "file": "ch03-mac-gameplay.mp4",
+    "sha256": "6234d391aa792c940e1208f3b2098b59cc23a5322151eb07e9d67043f2c2d631",
+    "width": 960,
+    "height": 600,
+    "codec": "h264",
+    "frames": 1033,
+    "duration_seconds": 35.230667,
+    "segment_2_starts_at_seconds": 19.093333,
+    "max_frame_timestamp_delta_seconds": 1e-06
+  }
+}

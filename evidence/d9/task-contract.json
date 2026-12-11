@@ -1,0 +1,29 @@
+{
+  "id": "D9-901",
+  "schema_version": 1,
+  "requirements": "You are the battery domain developer for Project Hustle Unity 6000.6.12f1. Baseline D9-base. Use Read on [module contract] and [Unity development guide], then implement module A exactly. You own only module/ in this isolated checkout. Use the actual Write tool to create BatteryRig.cs and BatteryRigImplementationTests.cs there. Do the initial implementation first, then use actual Edit on the new domain source to implement the running-removal guard or the charge condition as a meaningful second save. Write small focused NUnit implementation tests, class BatteryRigImplementationTests, referencing the frozen API. Verify the resulting files with Read. Do not run tools outside Read/Edit/Write or change README.md, protected tests, Unity, Git or any other path. Controller handles compilation, independent verification, commits. Your final response must be a bare JSON object (no fences) with summary and test_names listing the test method names.",
+  "acceptance": {
+    "json_keys": [
+      "summary",
+      "test_names"
+    ]
+  },
+  "workspace": {
+    "base_commit": "D9-base",
+    "write": [
+      "module/"
+    ],
+    "final_files": [
+      "module/BatteryRig.cs",
+      "module/BatteryRigImplementationTests.cs"
+    ]
+  },
+  "budget": {
+    "max_attempts": 2,
+    "max_seconds": 1800,
+    "attempt_seconds": 900,
+    "max_repairs": 1,
+    "max_diagnoses": 0,
+    "extra_cash_usd": 0
+  }
+}

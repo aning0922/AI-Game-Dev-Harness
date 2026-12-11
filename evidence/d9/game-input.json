@@ -1,0 +1,117 @@
+{
+  "candidate": "A",
+  "status": "PASS",
+  "counts": {
+    "key_events": 22,
+    "observations": 10,
+    "captures": 5
+  },
+  "observations": [
+    {
+      "action": "READY",
+      "location": "Ground",
+      "held": false,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "OUT_OF_RANGE",
+      "location": "Ground",
+      "held": false,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "PICKED_UP",
+      "location": "Held",
+      "held": true,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "OUT_OF_RANGE",
+      "location": "Held",
+      "held": true,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "INSTALLED",
+      "location": "Installed",
+      "held": false,
+      "installed": true,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "STARTED",
+      "location": "Installed",
+      "held": false,
+      "installed": true,
+      "running": true,
+      "lamp": true
+    },
+    {
+      "action": "RUNNING_LOCK",
+      "location": "Installed",
+      "held": false,
+      "installed": true,
+      "running": true,
+      "lamp": true
+    },
+    {
+      "action": "STOPPED",
+      "location": "Installed",
+      "held": false,
+      "installed": true,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "REMOVED",
+      "location": "Held",
+      "held": true,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    },
+    {
+      "action": "NO_BATTERY",
+      "location": "Held",
+      "held": true,
+      "installed": false,
+      "running": false,
+      "lamp": false
+    }
+  ],
+  "published_captures": {
+    "04-running": {
+      "file": "d9-motor-on.png",
+      "sha256": "673b6cc6a2bac11064f7b6e323057ae45aab4eda1dbaefffe63356cdc66bcf7b",
+      "state": {
+        "action": "STARTED",
+        "location": "Installed",
+        "held": false,
+        "installed": true,
+        "running": true,
+        "lamp": true
+      }
+    },
+    "05-start-refused": {
+      "file": "d9-start-refused.png",
+      "sha256": "b24533fe737b6b6ff8ac7ab6ddca5ebd2f81663c0e50fb5e95133601bfeade2c",
+      "state": {
+        "action": "NO_BATTERY",
+        "location": "Held",
+        "held": true,
+        "installed": false,
+        "running": false,
+        "lamp": false
+      }
+    }
+  }
+}

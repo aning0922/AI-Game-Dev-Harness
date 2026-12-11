@@ -1,6 +1,6 @@
 # 从 AI Coding 到 Agent Harness
 
-深圳 AI Friday · 3 分钟口播稿。时间和页码供讲者换页使用。[四页投屏版](ai-friday.pdf)
+深圳 AI Friday · 3 分钟口播稿。时间和页码供讲者换页使用。[四页投屏版](ai-friday.pdf) · [下载 PDF](ai-friday.pdf?raw=true)
 
 ### 0:00–0:35 · 第 1 页 · 两次退出码都是 0
 

@@ -1,17 +1,30 @@
 # AI Game Dev Harness
 
-Project Hustle 在 macOS 上使用这套工具协调多个 AI Agent 开发 Unity 游戏。Codex Desktop 总控分配任务、审阅代码和操作 Unity Editor，制作人负责试玩与体验签收。本仓库记录这套工具的功能和工作流程。
+这是 Project Hustle **已落地的 Agent Harness 工程实践展示仓库**。Codex Desktop 在 macOS 上协调多个 Agent 开发 Unity 游戏，按具体 Git 提交做独立验收。完整 Harness 实现暂不公开。这里可以查看实际游戏画面、任务契约、执行记录和验收回执。
 
-## 当前功能
+## 最新可玩画面
 
-- 总控**按模块派发任务**，开工前确定基线提交、模块接口、可写文件和验收条件。SQLite 记录每次执行的状态、用时和剩余预算。
-- Codex 原生子 Agent 与 DeepSeek 外部 Worker 在独立的 Git 工作树中**并行开发**。外部 Worker 只能写入分配的模块目录，总控核对最终文件清单后提交。
-- 总控通过 MCP **操作指定的 Unity Editor**，保存场景、发送按键并采集游戏画面。编辑、测试和构建共用独占租约，依次运行。
-- 验收程序**针对具体提交独立运行**，按改动选择回归测试、Unity EditMode 和 PlayMode 测试及资源检查。结果绑定完整提交 SHA，合入前再次核对。
-- **任务失败后**保留首次失败的日志和改动。总控按原因选择有限重试、原会话修复、独立诊断或暂停，沿用同一任务的预算。
+![CH-03 运行中的游戏画面，配送员从维修点骑车驶入街道，HUD 显示电池已安装、电机已开启。](media/ch03-riding.png)
 
-[系统架构](docs/architecture.md) · [协作流程](docs/workflow.md) · [验证范围与局限](docs/limitations.md)
+**CH-03 配送员与电动车联合表现。** 上图是 Unity Game View 的原始截图。视频来自同一候选的 Mac 独立试玩包。前 19 秒在维修点取电池、装车并骑行，随后切到已有携餐存档，上车骑行、停车下车后，餐包重新出现在配送员手中。[35 秒实机录像](media/ch03-mac-gameplay.mp4) · [下载 MP4](media/ch03-mac-gameplay.mp4?raw=true) · [双手持物近景](media/ch03-carrying.png)
+
+## 真实案例与核心数据
+
+| 工作包 | 这次实际验证了什么 | 直接证据 |
+|---|---|---|
+| **D9 · 双 Agent 交付电池交互** | DeepSeek 写电池规则和实现测试，Codex 原生子 Agent 写移动、按键和反馈。两者执行区间重叠 **43.810 秒**。 | [完整案例](docs/case-study.md) · [实际任务契约](evidence/d9/task-contract.json) · [双 Agent 执行记录](evidence/d9/dual-agent-run.json) |
+| **D9 · 候选验收** | Harness 回归 **86/86**，Unity EditMode **23/23**、PlayMode **5/5**。电机运行时拒绝拆卸，拆下电池后拒绝启动。归档交付换了提交，门禁拒绝沿用旧回执。 | [按键结果与画面](docs/case-study.md#运行中到底发生了什么) · [通过与拒绝回执](evidence/d9/quality-gates.json) |
+| **CH-03 · 人车联合表现** | 最新画面来自后续的单总控工作包。EditMode **122/122**、PlayMode **10/10**，Mac 构建零错误、零警告。该候选待制作人试玩签收。 | [测试计数、截图与录像来源](evidence/ch03/capture.json) |
+
+## 当前功能与边界
+
+- **任务与权限。** 总控先冻结接口、独立用例和写范围。原生 Agent 与外部 Worker 分用 Git 工作树，外部 Worker 只能写入分配的模块目录，收尾时按文件清单签入。
+- **执行与恢复。** SQLite 记录尝试、预算和失败原因。总控依据首败记录选择重试、原会话修复、独立诊断或暂停。
+- **Unity 与验收。** 总控操作指定的 Editor，编辑、测试与构建依次取得独占租约。独立验收程序检查候选提交、测试结果和进程退出状态，集成前再次核对回执。
+- **验证范围。** 双 Agent 实测覆盖一名原生执行者和一名外部执行者。43.810 秒是执行时间的交集。提速倍数还缺同任务单 Agent 对照。Windows 实机与玩家体验各需单独验收。
+
+[系统架构](docs/architecture.md) · [协作流程](docs/workflow.md) · [证据索引与脱敏说明](evidence/README.md) · [已知局限](docs/limitations.md) · [四页分享 PDF](presentation/ai-friday.pdf)
 
 ## English summary
 
-Project Hustle uses this local harness to coordinate AI agents working on a Unity game. A Codex controller assigns separate Git worktrees, reviews changes and supervises the Unity Editor. The harness tracks task budgets and failures in SQLite and ties independent test results to the exact Git commit under review.
+This repository documents an agent harness used to develop and validate a Unity game on macOS. The full implementation remains private. The D9 records show two agents delivering one battery interaction and a gate rejecting a receipt for a different commit. The screenshots and 35-second gameplay video show CH-03, a later playable candidate.
